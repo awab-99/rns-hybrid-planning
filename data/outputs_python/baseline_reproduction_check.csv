@@ -1,0 +1,11 @@
+column,max_rel_diff
+Total_Consumption_GWh,4.8854096170488894e-15
+Peak_Load_MW,4.565801657297421e-15
+Residential_GWh,4.953996008388325e-15
+Commercial_GWh,4.642685964157788e-15
+Industrial_GWh,4.746627826069946e-15
+Agricultural_GWh,4.9016974746999114e-15
+Avg_Max_Temp_C,0.0
+Avg_Min_Temp_C,0.0
+Population_Total,3.648698342476107e-15
+Electrification_Rate_percent,1.942749758533949e-15

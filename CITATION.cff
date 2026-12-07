@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata and the associated paper."
+title: "River Nile State PV-wind-BESS planning: reconstructed baseline, demand projection, adequacy and load-flow summaries (code and data)"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+authors:
+  - family-names: Abbas
+    given-names: Awab Hashim Ahmed
+    email: awabhashim2468@gmail.com
+    affiliation: "Department of Electrical and Electronic Engineering, Faculty of Engineering and Technology, Nile Valley University, Atbara, Sudan"
+  - family-names: Mohamed
+    given-names: Esraa Haj Ahmed Siddig
+    affiliation: "Nile Valley University, Sudan"
+  - family-names: Ali
+    given-names: Omnia Hamid Alamin
+    affiliation: "Nile Valley University, Sudan"
+  - family-names: Aldabi
+    given-names: Alzubair Hassan Karamallah
+    affiliation: "Nile Valley University, Sudan"
+  - family-names: Ribah
+    given-names: Mashaer Alsir
+    affiliation: "Nile Valley University, Sudan"
+abstract: "Code and data supporting a planning study of a decentralised PV-wind-BESS hybrid system for River Nile State, Sudan, 2025-2055: a reconstructed monthly baseline (calibrated, not measured), a NARX-type demand projection, scenario and adequacy analyses, and summaries of ETAP load-flow and short-circuit studies."
+keywords:
+  - load projection
+  - data-scarce grids
+  - hybrid PV-wind-BESS
+  - ETAP
+  - Sudan

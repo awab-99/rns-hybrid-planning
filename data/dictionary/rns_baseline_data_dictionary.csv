@@ -1,0 +1,52 @@
+column,unit,status_class,how_generated,used_by_projection_model
+Year,-,identifier,calendar year,True
+Month,-,identifier,calendar month,True
+State,-,identifier,River Nile,False
+District,-,identifier,six districts,True
+Latitude,deg,identifier,"district centre, approximate",False
+Longitude,deg,identifier,"district centre, approximate",False
+Grid_Substation_ID,-,identifier,label built from district and month (not a station code),False
+Total_Consumption_GWh,GWh,core,monthly energy = LF x peak x hours / 1000 (derived),True
+Peak_Load_MW,MW,core,district monthly peak; anchored on the 2022 state peak 368.1 MW (assumed shares and growth),True
+Peak_Hour_Local,h,placeholder,constant 16,False
+Residential_GWh,GWh,core,energy x residential share (derived; shares assumed),True
+Commercial_GWh,GWh,core,energy x commercial share (derived),True
+Industrial_GWh,GWh,core,energy x industrial share (derived),True
+Industrial_Sectors_Breakdown,text,placeholder,constant label,False
+Agricultural_GWh,GWh,core,energy x agricultural share (derived),True
+Transmission_Losses_percent,%,placeholder,linear trend 15 -> 10 %,False
+Avg_Temp_C,degC,climate,"monthly mean, state-wide climatology",False
+Avg_Max_Temp_C,degC,climate,monthly mean of daily maximum,True
+Avg_Min_Temp_C,degC,climate,monthly mean of daily minimum,True
+Precipitation_mm,mm/month,climate,climatology,False
+Humidity_percent,%,climate,climatology,False
+Sunshine_Hours,h/month,climate,climatology,False
+Solar_Irradiance_kWh_m2,kWh/m2/month,climate,daily value x days in month,False
+PV_Potential_kWh_m2_day,kWh/m2/day,climate,climatology,False
+Wind_Speed_10m_m_s,m/s,climate_approx,approximate monthly mean,False
+Wind_Speed_50m_m_s,m/s,climate_approx,10 m value x (50/10)^(1/7),False
+Wind_Speed_100m_m_s,m/s,climate_approx,10 m value x (100/10)^(1/7),False
+Wind_Power_Density_W_m2,W/m2,climate_approx,0.5 rho v50^3,False
+Wind_Potential_Class,-,climate_approx,rough class derived from power density,False
+Wind_Direction_deg,deg,climate_approx,constant 30,False
+Population_Total,persons,driver,approximate base population grown at 2.0-2.5 %/yr by district,True
+Population_Urban,persons,driver,"fixed urban split (70 % urban districts, 40 % others)",False
+Population_Rural,persons,driver,remainder,False
+Population_Growth_Rate_percent,%,driver,assumed constant district growth rate,False
+GDP_per_Capita_USD,USD,placeholder,900 x 1.02^(year-2005),False
+Industrial_Output_Index,index,placeholder,60 + 2 x (year-2005),False
+Agricultural_Land_km2,km2,placeholder,"constant 40,000",False
+Electrification_Rate_percent,%,driver,"piece-wise linear through 2005, 2023 (state about 67 %) and 2025 values",True
+Existing_Generation_Capacity_MW_Hydro,MW,placeholder,constant 125,False
+Existing_Generation_Capacity_MW_Thermal,MW,placeholder,constant 50,False
+Diesel_Capacity_MW,MW,placeholder,constant 30,False
+Renewable_Target_MW_by2030,MW,placeholder,constant 500,False
+Global_Fuel_Price_USD_per_barrel,USD/bbl,placeholder,sinusoid around 70,False
+Drought_Frequency_events,-,placeholder,constant 0,False
+Holidays_in_Month_count,-,placeholder,1 in July and December,False
+Demand_Response_Potential_MW,MW,placeholder,3 % of peak,False
+Peak_Temperature_C,degC,climate,equal to Avg_Max_Temp_C,False
+Cooling_Degree_Days,degC.days,climate,"max(0, Tmax-18) x days",False
+Heating_Degree_Days,degC.days,climate,"max(0, 18-Tmin) x days",False
+Sources,-,identifier,provenance tag: MODELLED,False
+Notes,-,identifier,construction note,False

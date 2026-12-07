@@ -1,0 +1,2629 @@
+{
+ "baseline_state": {
+  "2005": {
+   "peak": 222.05161634509267,
+   "gwh": 679.189260521873
+  },
+  "2006": {
+   "peak": 228.7306093859527,
+   "gwh": 699.6182959827205
+  },
+  "2007": {
+   "peak": 235.61337119174954,
+   "gwh": 720.6705989480021
+  },
+  "2008": {
+   "peak": 242.70620024376046,
+   "gwh": 744.2766191526907
+  },
+  "2009": {
+   "peak": 250.0155920237295,
+   "gwh": 764.7226706138213
+  },
+  "2010": {
+   "peak": 257.54824524094784,
+   "gwh": 787.7627963853872
+  },
+  "2011": {
+   "peak": 265.3110682580168,
+   "gwh": 811.5069425046894
+  },
+  "2012": {
+   "peak": 273.3111857216793,
+   "gwh": 838.1290839757777
+  },
+  "2013": {
+   "peak": 281.55594540532604,
+   "gwh": 861.1951468895786
+  },
+  "2014": {
+   "peak": 290.05292526998375,
+   "gwh": 887.1848584977879
+  },
+  "2015": {
+   "peak": 298.80994075081117,
+   "gwh": 913.9699410236389
+  },
+  "2016": {
+   "peak": 307.83505227638506,
+   "gwh": 943.9990891656261
+  },
+  "2017": {
+   "peak": 317.1365730282467,
+   "gwh": 970.0256096526099
+  },
+  "2018": {
+   "peak": 326.72307694846745,
+   "gwh": 999.3478483993234
+  },
+  "2019": {
+   "peak": 336.60340700321115,
+   "gwh": 1029.568813119365
+  },
+  "2020": {
+   "peak": 346.7866837105545,
+   "gwh": 1063.4471647615046
+  },
+  "2021": {
+   "peak": 357.2823139410748,
+   "gwh": 1092.819384057347
+  },
+  "2022": {
+   "peak": 368.1,
+   "gwh": 1125.9074395097352
+  },
+  "2023": {
+   "peak": 379.249749,
+   "gwh": 1160.011175852485
+  },
+  "2024": {
+   "peak": 390.741882534,
+   "gwh": 1198.23905199653
+  },
+  "2025": {
+   "peak": 402.587046657684,
+   "gwh": 1231.3929662649803
+  }
+ },
+ "baseline_districts": [
+  {
+   "district": "Atbara",
+   "share2022": 23.5,
+   "g": 3.0,
+   "peak2022": 86.5035,
+   "peak2025": 94.5247100445,
+   "pop2005": 180.0,
+   "gpop": 2.5,
+   "pop2025": 294.950959252271,
+   "e2005": 45.0,
+   "e2023": 78.0,
+   "e2025": 80.0
+  },
+  {
+   "district": "Shandi",
+   "share2022": 39.5,
+   "g": 3.4000000000000004,
+   "peak2022": 145.3995,
+   "peak2025": 160.740209247948,
+   "pop2005": 140.0,
+   "gpop": 2.4,
+   "pop2025": 224.971326196259,
+   "e2005": 40.0,
+   "e2023": 72.0,
+   "e2025": 75.0
+  },
+  {
+   "district": "Al damer",
+   "share2022": 10.0,
+   "g": 3.0,
+   "peak2022": 36.81,
+   "peak2025": 40.22328087,
+   "pop2005": 120.0,
+   "gpop": 2.3,
+   "pop2025": 189.10104128342,
+   "e2005": 35.0,
+   "e2023": 68.0,
+   "e2025": 71.0
+  },
+  {
+   "district": "Berber",
+   "share2022": 16.5,
+   "g": 2.6,
+   "peak2022": 60.7365,
+   "peak2025": 65.598188126724,
+   "pop2005": 100.0,
+   "gpop": 2.1,
+   "pop2025": 151.535658916323,
+   "e2005": 28.0,
+   "e2023": 62.0,
+   "e2025": 65.0
+  },
+  {
+   "district": "Abuhamad",
+   "share2022": 8.0,
+   "g": 2.4,
+   "peak2022": 29.448,
+   "peak2025": 31.619549233152,
+   "pop2005": 60.0,
+   "gpop": 2.0,
+   "pop2025": 89.1568437587013,
+   "e2005": 20.0,
+   "e2023": 55.0,
+   "e2025": 58.0
+  },
+  {
+   "district": "Almatama",
+   "share2022": 2.5,
+   "g": 2.4,
+   "peak2022": 9.2025,
+   "peak2025": 9.88110913536,
+   "pop2005": 70.0,
+   "gpop": 2.0,
+   "pop2025": 104.01631771848501,
+   "e2005": 22.0,
+   "e2023": 58.0,
+   "e2025": 61.0
+  }
+ ],
+ "heldout": [
+  {
+   "District": "Atbara",
+   "NARX_onestep_E_MAPE": 0.44,
+   "NARX_onestep_Peak_MAPE": 0.4398,
+   "NARX_onestep_Peak_RMSE_MW": 0.4819,
+   "NARX_rec48_E_MAPE": 0.463,
+   "NARX_rec48_Peak_MAPE": 0.4608,
+   "NARX_rec48_Peak_RMSE_MW": 0.5308,
+   "NARX_rec48_Peak_maxAPE": 1.6823,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.4069
+  },
+  {
+   "District": "Shandi",
+   "NARX_onestep_E_MAPE": 0.3334,
+   "NARX_onestep_Peak_MAPE": 0.3364,
+   "NARX_onestep_Peak_RMSE_MW": 0.7394,
+   "NARX_rec48_E_MAPE": 0.4813,
+   "NARX_rec48_Peak_MAPE": 0.4844,
+   "NARX_rec48_Peak_RMSE_MW": 1.0514,
+   "NARX_rec48_Peak_maxAPE": 3.4491,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.6893
+  },
+  {
+   "District": "Al damer",
+   "NARX_onestep_E_MAPE": 0.3652,
+   "NARX_onestep_Peak_MAPE": 0.3658,
+   "NARX_onestep_Peak_RMSE_MW": 0.1923,
+   "NARX_rec48_E_MAPE": 0.4473,
+   "NARX_rec48_Peak_MAPE": 0.4484,
+   "NARX_rec48_Peak_RMSE_MW": 0.2337,
+   "NARX_rec48_Peak_maxAPE": 1.7727,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.1731
+  },
+  {
+   "District": "Berber",
+   "NARX_onestep_E_MAPE": 0.4007,
+   "NARX_onestep_Peak_MAPE": 0.3948,
+   "NARX_onestep_Peak_RMSE_MW": 0.3035,
+   "NARX_rec48_E_MAPE": 0.5061,
+   "NARX_rec48_Peak_MAPE": 0.5006,
+   "NARX_rec48_Peak_RMSE_MW": 0.3758,
+   "NARX_rec48_Peak_maxAPE": 2.433,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.2834
+  },
+  {
+   "District": "Abuhamad",
+   "NARX_onestep_E_MAPE": 0.303,
+   "NARX_onestep_Peak_MAPE": 0.303,
+   "NARX_onestep_Peak_RMSE_MW": 0.1232,
+   "NARX_rec48_E_MAPE": 0.3308,
+   "NARX_rec48_Peak_MAPE": 0.3308,
+   "NARX_rec48_Peak_RMSE_MW": 0.1272,
+   "NARX_rec48_Peak_maxAPE": 1.9683,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.1369
+  },
+  {
+   "District": "Almatama",
+   "NARX_onestep_E_MAPE": 0.5668,
+   "NARX_onestep_Peak_MAPE": 0.5674,
+   "NARX_onestep_Peak_RMSE_MW": 0.0684,
+   "NARX_rec48_E_MAPE": 0.755,
+   "NARX_rec48_Peak_MAPE": 0.7554,
+   "NARX_rec48_Peak_RMSE_MW": 0.083,
+   "NARX_rec48_Peak_maxAPE": 3.8518,
+   "Naive_rec48_E_MAPE": 0.2002,
+   "Naive_rec48_Peak_MAPE": 0.2002,
+   "Naive_rec48_Peak_RMSE_MW": 0.0428
+  }
+ ],
+ "matlab_val": [
+  {
+   "District": "Abuhamad",
+   "RMSE_logE": 0.01354,
+   "RMSE_logitLF": 0.00021,
+   "RMSE_shareR": 0.00859,
+   "RMSE_shareC": 0.00859,
+   "RMSE_shareI": 0.00859,
+   "RMSE_Total": 0.0965,
+   "RMSE_Peak": 0.00337
+  },
+  {
+   "District": "Al damer",
+   "RMSE_logE": 0.01454,
+   "RMSE_logitLF": 0.00036,
+   "RMSE_shareR": 0.0061,
+   "RMSE_shareC": 0.0061,
+   "RMSE_shareI": 0.0061,
+   "RMSE_Total": 0.1303,
+   "RMSE_Peak": 0.00736
+  },
+  {
+   "District": "Almatama",
+   "RMSE_logE": 0.01311,
+   "RMSE_logitLF": 9e-05,
+   "RMSE_shareR": 0.00349,
+   "RMSE_shareC": 0.00349,
+   "RMSE_shareI": 0.00349,
+   "RMSE_Total": 0.02906,
+   "RMSE_Peak": 0.00046
+  },
+  {
+   "District": "Atbara",
+   "RMSE_logE": 0.01566,
+   "RMSE_logitLF": 1e-05,
+   "RMSE_shareR": 0.01304,
+   "RMSE_shareC": 0.01304,
+   "RMSE_shareI": 0.01304,
+   "RMSE_Total": 0.3457,
+   "RMSE_Peak": 0.00029
+  },
+  {
+   "District": "Berber",
+   "RMSE_logE": 0.01455,
+   "RMSE_logitLF": 0.00054,
+   "RMSE_shareR": 0.01202,
+   "RMSE_shareC": 0.01202,
+   "RMSE_shareI": 0.01202,
+   "RMSE_Total": 0.21699,
+   "RMSE_Peak": 0.01783
+  },
+  {
+   "District": "Shandi",
+   "RMSE_logE": 0.01347,
+   "RMSE_logitLF": 0.00055,
+   "RMSE_shareR": 0.00912,
+   "RMSE_shareC": 0.00912,
+   "RMSE_shareI": 0.00912,
+   "RMSE_Total": 0.48309,
+   "RMSE_Peak": 0.04405
+  }
+ ],
+ "selected": [
+  {
+   "District": "Atbara",
+   "Target": "E",
+   "hidden": 40,
+   "alpha": 0.01,
+   "seed": 2,
+   "val_rmse": 0.00664
+  },
+  {
+   "District": "Atbara",
+   "Target": "LF",
+   "hidden": 20,
+   "alpha": 0.1,
+   "seed": 2,
+   "val_rmse": 1e-05
+  },
+  {
+   "District": "Atbara",
+   "Target": "SH",
+   "hidden": 10,
+   "alpha": 0.1,
+   "seed": 0,
+   "val_rmse": 0.0005
+  },
+  {
+   "District": "Shandi",
+   "Target": "E",
+   "hidden": 20,
+   "alpha": 0.01,
+   "seed": 0,
+   "val_rmse": 0.00672
+  },
+  {
+   "District": "Shandi",
+   "Target": "LF",
+   "hidden": 60,
+   "alpha": 0.1,
+   "seed": 2,
+   "val_rmse": 1e-05
+  },
+  {
+   "District": "Shandi",
+   "Target": "SH",
+   "hidden": 10,
+   "alpha": 0.1,
+   "seed": 1,
+   "val_rmse": 0.00058
+  },
+  {
+   "District": "Al damer",
+   "Target": "E",
+   "hidden": 10,
+   "alpha": 0.01,
+   "seed": 1,
+   "val_rmse": 0.00646
+  },
+  {
+   "District": "Al damer",
+   "Target": "LF",
+   "hidden": 40,
+   "alpha": 0.1,
+   "seed": 2,
+   "val_rmse": 0.0
+  },
+  {
+   "District": "Al damer",
+   "Target": "SH",
+   "hidden": 20,
+   "alpha": 0.1,
+   "seed": 0,
+   "val_rmse": 0.00045
+  },
+  {
+   "District": "Berber",
+   "Target": "E",
+   "hidden": 30,
+   "alpha": 0.01,
+   "seed": 1,
+   "val_rmse": 0.00689
+  },
+  {
+   "District": "Berber",
+   "Target": "LF",
+   "hidden": 50,
+   "alpha": 0.1,
+   "seed": 2,
+   "val_rmse": 1e-05
+  },
+  {
+   "District": "Berber",
+   "Target": "SH",
+   "hidden": 40,
+   "alpha": 0.1,
+   "seed": 0,
+   "val_rmse": 0.00065
+  },
+  {
+   "District": "Abuhamad",
+   "Target": "E",
+   "hidden": 10,
+   "alpha": 0.01,
+   "seed": 1,
+   "val_rmse": 0.00669
+  },
+  {
+   "District": "Abuhamad",
+   "Target": "LF",
+   "hidden": 60,
+   "alpha": 0.1,
+   "seed": 0,
+   "val_rmse": 1e-05
+  },
+  {
+   "District": "Abuhamad",
+   "Target": "SH",
+   "hidden": 30,
+   "alpha": 0.1,
+   "seed": 0,
+   "val_rmse": 0.00058
+  },
+  {
+   "District": "Almatama",
+   "Target": "E",
+   "hidden": 40,
+   "alpha": 0.01,
+   "seed": 1,
+   "val_rmse": 0.00804
+  },
+  {
+   "District": "Almatama",
+   "Target": "LF",
+   "hidden": 30,
+   "alpha": 0.1,
+   "seed": 1,
+   "val_rmse": 1e-05
+  },
+  {
+   "District": "Almatama",
+   "Target": "SH",
+   "hidden": 20,
+   "alpha": 0.1,
+   "seed": 1,
+   "val_rmse": 0.00062
+  }
+ ],
+ "ref_district": {
+  "2026": {
+   "Atbara": 93.9611432379367,
+   "Shandi": 163.755839526095,
+   "Al damer": 40.6495761671315,
+   "Berber": 66.6426838282341,
+   "Abuhamad": 31.7223398158351,
+   "Almatama": 9.94116816247092
+  },
+  "2030": {
+   "Atbara": 111.130050745763,
+   "Shandi": 186.993085447611,
+   "Al damer": 45.8971096101739,
+   "Berber": 75.3569433354925,
+   "Abuhamad": 35.0148865034286,
+   "Almatama": 11.000970934584
+  },
+  "2035": {
+   "Atbara": 127.345189537401,
+   "Shandi": 219.030694669697,
+   "Al damer": 53.0502860891615,
+   "Berber": 87.6103883783762,
+   "Abuhamad": 39.8909708957705,
+   "Almatama": 12.5688498671342
+  },
+  "2040": {
+   "Atbara": 224.425735676766,
+   "Shandi": 252.786541896113,
+   "Al damer": 60.5067980547047,
+   "Berber": 101.24205582222,
+   "Abuhamad": 45.3028559455381,
+   "Almatama": 14.325293907554
+  },
+  "2045": {
+   "Atbara": 277.941624658367,
+   "Shandi": 307.795132990028,
+   "Al damer": 67.6214049568335,
+   "Berber": 115.654291839685,
+   "Abuhamad": 51.1193070595456,
+   "Almatama": 16.2090941571252
+  },
+  "2050": {
+   "Atbara": 277.941624658367,
+   "Shandi": 405.049502114435,
+   "Al damer": 74.4571800207507,
+   "Berber": 129.68014028331,
+   "Abuhamad": 57.043604224617,
+   "Almatama": 18.1045692488892
+  },
+  "2055": {
+   "Atbara": 278.26184621197,
+   "Shandi": 483.104541853324,
+   "Al damer": 80.6688123940049,
+   "Berber": 141.490793691136,
+   "Abuhamad": 62.7955486638695,
+   "Almatama": 20.501593472928
+  }
+ },
+ "ref_state": {
+  "2026": {
+   "coinc": 406.6727507377033,
+   "gwh": 1259.036707364258,
+   "noncoinc": 406.67275073770327
+  },
+  "2027": {
+   "coinc": 418.0106080139627,
+   "gwh": 1303.453878482466,
+   "noncoinc": 418.0106080139627
+  },
+  "2028": {
+   "coinc": 430.1748589085673,
+   "gwh": 1345.4170966649476,
+   "noncoinc": 430.8339173865805
+  },
+  "2029": {
+   "coinc": 447.5219853548615,
+   "gwh": 1389.0903303474943,
+   "noncoinc": 447.8936887388795
+  },
+  "2030": {
+   "coinc": 465.170497696673,
+   "gwh": 1436.204754228295,
+   "noncoinc": 465.393046577053
+  },
+  "2031": {
+   "coinc": 478.3133356648177,
+   "gwh": 1481.0541991720763,
+   "noncoinc": 478.4469071487257
+  },
+  "2032": {
+   "coinc": 489.7040076655748,
+   "gwh": 1517.9754664947677,
+   "noncoinc": 489.8407286839898
+  },
+  "2033": {
+   "coinc": 501.2902383307287,
+   "gwh": 1555.853084049546,
+   "noncoinc": 501.4293886507277
+  },
+  "2034": {
+   "coinc": 513.7188944921645,
+   "gwh": 1600.036209990949,
+   "noncoinc": 513.8834965195006
+  },
+  "2035": {
+   "coinc": 539.2649157480174,
+   "gwh": 1655.1752745618094,
+   "noncoinc": 539.4963794375404
+  },
+  "2036": {
+   "coinc": 566.5344621328343,
+   "gwh": 1715.9734027818026,
+   "noncoinc": 566.9536714960982
+  },
+  "2037": {
+   "coinc": 595.7187093653781,
+   "gwh": 1779.7474046893465,
+   "noncoinc": 596.3795455213202
+  },
+  "2038": {
+   "coinc": 626.9567463766366,
+   "gwh": 1846.9371295628393,
+   "noncoinc": 627.9704311875486
+  },
+  "2039": {
+   "coinc": 660.4055307406409,
+   "gwh": 1917.7497861306895,
+   "noncoinc": 661.9441637712358
+  },
+  "2040": {
+   "coinc": 696.2126182876548,
+   "gwh": 1992.465900355539,
+   "noncoinc": 698.5892813028958
+  },
+  "2041": {
+   "coinc": 734.8134054364627,
+   "gwh": 2070.9611498054023,
+   "noncoinc": 738.1155270244667
+  },
+  "2042": {
+   "coinc": 778.2622587682813,
+   "gwh": 2153.738126810524,
+   "noncoinc": 778.2622587682813
+  },
+  "2043": {
+   "coinc": 796.2478737093224,
+   "gwh": 2239.8008227004975,
+   "noncoinc": 796.2478737093224
+  },
+  "2044": {
+   "coinc": 815.5276052219654,
+   "gwh": 2321.369189417203,
+   "noncoinc": 815.5276052219654
+  },
+  "2045": {
+   "coinc": 836.3408556615843,
+   "gwh": 2394.2315098306976,
+   "noncoinc": 836.3408556615843
+  },
+  "2046": {
+   "coinc": 858.8442821010929,
+   "gwh": 2456.6177518576096,
+   "noncoinc": 858.8442821010929
+  },
+  "2047": {
+   "coinc": 883.1093981616004,
+   "gwh": 2514.2895293077922,
+   "noncoinc": 883.1636484149885
+  },
+  "2048": {
+   "coinc": 909.0090458204754,
+   "gwh": 2568.587296044677,
+   "noncoinc": 909.1941316061204
+  },
+  "2049": {
+   "coinc": 936.1974881553454,
+   "gwh": 2626.5390475390177,
+   "noncoinc": 936.5173239832061
+  },
+  "2050": {
+   "coinc": 961.7645331917261,
+   "gwh": 2690.238766133742,
+   "noncoinc": 962.2766205503689
+  },
+  "2051": {
+   "coinc": 977.7505179453854,
+   "gwh": 2748.9696700645286,
+   "noncoinc": 978.5603961341552
+  },
+  "2052": {
+   "coinc": 991.482700077402,
+   "gwh": 2805.574637305787,
+   "noncoinc": 992.5724655592011
+  },
+  "2053": {
+   "coinc": 1003.0501429093108,
+   "gwh": 2862.3618959890646,
+   "noncoinc": 1004.2576354277301
+  },
+  "2054": {
+   "coinc": 1012.2589843994298,
+   "gwh": 2920.8773356784122,
+   "noncoinc": 1040.0250321068047
+  },
+  "2055": {
+   "coinc": 1020.756261475149,
+   "gwh": 2991.6090242811324,
+   "noncoinc": 1066.8231362872325
+  }
+ },
+ "scen": [
+  {
+   "Year": 2030,
+   "Reference_peak_MW": 465.39,
+   "Reference_energy_GWh": 1436.2,
+   "Low_peak_MW": 452.52,
+   "Low_energy_GWh": 1404.24,
+   "High_peak_MW": 488.36,
+   "High_energy_GWh": 1507.08,
+   "ConstGrowth_peak_MW": 467.16
+  },
+  {
+   "Year": 2035,
+   "Reference_peak_MW": 539.5,
+   "Reference_energy_GWh": 1655.18,
+   "Low_peak_MW": 507.21,
+   "Low_energy_GWh": 1584.77,
+   "High_peak_MW": 594.06,
+   "High_energy_GWh": 1822.57,
+   "ConstGrowth_peak_MW": 542.08
+  },
+  {
+   "Year": 2040,
+   "Reference_peak_MW": 698.59,
+   "Reference_energy_GWh": 1992.47,
+   "Low_peak_MW": 555.7,
+   "Low_energy_GWh": 1759.22,
+   "High_peak_MW": 807.2,
+   "High_energy_GWh": 2302.23,
+   "ConstGrowth_peak_MW": 629.02
+  },
+  {
+   "Year": 2045,
+   "Reference_peak_MW": 836.34,
+   "Reference_energy_GWh": 2394.23,
+   "Low_peak_MW": 597.7,
+   "Low_energy_GWh": 1918.05,
+   "High_peak_MW": 1014.06,
+   "High_energy_GWh": 2902.98,
+   "ConstGrowth_peak_MW": 729.9
+  },
+  {
+   "Year": 2050,
+   "Reference_peak_MW": 962.28,
+   "Reference_energy_GWh": 2690.24,
+   "Low_peak_MW": 636.76,
+   "Low_energy_GWh": 2064.19,
+   "High_peak_MW": 1224.33,
+   "High_energy_GWh": 3422.86,
+   "ConstGrowth_peak_MW": 846.97
+  },
+  {
+   "Year": 2055,
+   "Reference_peak_MW": 1066.82,
+   "Reference_energy_GWh": 2991.61,
+   "Low_peak_MW": 672.7,
+   "Low_energy_GWh": 2204.32,
+   "High_peak_MW": 1424.33,
+   "High_energy_GWh": 3994.13,
+   "ConstGrowth_peak_MW": 982.81
+  }
+ ],
+ "yields": {
+  "CF_pv": 0.239998725678525,
+  "CF_wind": 0.3500032995215519,
+  "max_abs_resid_GWh": 0.0013612997565815,
+  "g_ref_pct": 3.301767950007428,
+  "g_const_pct": 3.0197028627882982
+ },
+ "sens": [
+  {
+   "Scenario": "Low",
+   "LoadFactor": 0.35,
+   "Peak_2055_MW": 672.7,
+   "Energy_2055_GWh": 1928.78,
+   "Renewable_energy_GWh": 1388.72,
+   "PV_required_MW": 410.77,
+   "Wind_required_MW": 171.27,
+   "Total_required_MW": 582.04,
+   "Margin_vs_ref_plan_pct": 55.1
+  },
+  {
+   "Scenario": "Low",
+   "LoadFactor": 0.4,
+   "Peak_2055_MW": 672.7,
+   "Energy_2055_GWh": 2204.32,
+   "Renewable_energy_GWh": 1587.11,
+   "PV_required_MW": 469.45,
+   "Wind_required_MW": 195.74,
+   "Total_required_MW": 665.19,
+   "Margin_vs_ref_plan_pct": 35.72
+  },
+  {
+   "Scenario": "Low",
+   "LoadFactor": 0.45,
+   "Peak_2055_MW": 672.7,
+   "Energy_2055_GWh": 2479.86,
+   "Renewable_energy_GWh": 1785.5,
+   "PV_required_MW": 528.13,
+   "Wind_required_MW": 220.21,
+   "Total_required_MW": 748.34,
+   "Margin_vs_ref_plan_pct": 20.64
+  },
+  {
+   "Scenario": "Reference",
+   "LoadFactor": 0.35,
+   "Peak_2055_MW": 1066.82,
+   "Energy_2055_GWh": 2617.66,
+   "Renewable_energy_GWh": 1884.71,
+   "PV_required_MW": 557.47,
+   "Wind_required_MW": 232.45,
+   "Total_required_MW": 789.92,
+   "Margin_vs_ref_plan_pct": 14.29
+  },
+  {
+   "Scenario": "Reference",
+   "LoadFactor": 0.4,
+   "Peak_2055_MW": 1066.82,
+   "Energy_2055_GWh": 2991.61,
+   "Renewable_energy_GWh": 2153.96,
+   "PV_required_MW": 637.11,
+   "Wind_required_MW": 265.65,
+   "Total_required_MW": 902.77,
+   "Margin_vs_ref_plan_pct": -0.0
+  },
+  {
+   "Scenario": "Reference",
+   "LoadFactor": 0.45,
+   "Peak_2055_MW": 1066.82,
+   "Energy_2055_GWh": 3365.56,
+   "Renewable_energy_GWh": 2423.2,
+   "PV_required_MW": 716.75,
+   "Wind_required_MW": 298.86,
+   "Total_required_MW": 1015.61,
+   "Margin_vs_ref_plan_pct": -11.11
+  },
+  {
+   "Scenario": "High",
+   "LoadFactor": 0.35,
+   "Peak_2055_MW": 1424.33,
+   "Energy_2055_GWh": 3494.86,
+   "Renewable_energy_GWh": 2516.3,
+   "PV_required_MW": 744.29,
+   "Wind_required_MW": 310.34,
+   "Total_required_MW": 1054.63,
+   "Margin_vs_ref_plan_pct": -14.4
+  },
+  {
+   "Scenario": "High",
+   "LoadFactor": 0.4,
+   "Peak_2055_MW": 1424.33,
+   "Energy_2055_GWh": 3994.13,
+   "Renewable_energy_GWh": 2875.77,
+   "PV_required_MW": 850.62,
+   "Wind_required_MW": 354.68,
+   "Total_required_MW": 1205.29,
+   "Margin_vs_ref_plan_pct": -25.1
+  },
+  {
+   "Scenario": "High",
+   "LoadFactor": 0.45,
+   "Peak_2055_MW": 1424.33,
+   "Energy_2055_GWh": 4493.4,
+   "Renewable_energy_GWh": 3235.25,
+   "PV_required_MW": 956.95,
+   "Wind_required_MW": 399.01,
+   "Total_required_MW": 1355.96,
+   "Margin_vs_ref_plan_pct": -33.42
+  }
+ ],
+ "etap": [
+  {
+   "Year": 2025,
+   "Buses": 48,
+   "Load_MW": 393.515,
+   "Generation_MW": 411.82,
+   "Loss_MW": 18.305,
+   "Loss_pct_of_load": 4.652,
+   "Grid_import_MW": 358.62,
+   "Wind_MW_dispatched": 0.0,
+   "Vmin_pct_33kV_and_above": 96.171,
+   "Vmax_pct_33kV_and_above": 103.511,
+   "Buses_outside_95_105": 2,
+   "Max_transformer_loading_pct": 99.366,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 4,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 99.366,
+   "Grid_xfmr_max_id": "SHN TR01-T",
+   "Plant_xfmr_elements": 14,
+   "Plant_xfmr_max_pct": 77.411
+  },
+  {
+   "Year": 2030,
+   "Buses": 164,
+   "Load_MW": 467.949,
+   "Generation_MW": 479.51,
+   "Loss_MW": 11.561,
+   "Loss_pct_of_load": 2.471,
+   "Grid_import_MW": 218.71,
+   "Wind_MW_dispatched": 56.0,
+   "Vmin_pct_33kV_and_above": 97.66,
+   "Vmax_pct_33kV_and_above": 101.34,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 89.8,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 2,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 89.8,
+   "Grid_xfmr_max_id": "SHN TR02-P",
+   "Plant_xfmr_elements": 73,
+   "Plant_xfmr_max_pct": 84.1
+  },
+  {
+   "Year": 2035,
+   "Buses": 224,
+   "Load_MW": 542.696,
+   "Generation_MW": 556.106,
+   "Loss_MW": 13.411,
+   "Loss_pct_of_load": 2.471,
+   "Grid_import_MW": 181.706,
+   "Wind_MW_dispatched": 92.0,
+   "Vmin_pct_33kV_and_above": 97.4,
+   "Vmax_pct_33kV_and_above": 101.6,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 89.8,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 4,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 89.8,
+   "Grid_xfmr_max_id": "SHN TR01-T",
+   "Plant_xfmr_elements": 104,
+   "Plant_xfmr_max_pct": 84.1
+  },
+  {
+   "Year": 2040,
+   "Buses": 311,
+   "Load_MW": 701.045,
+   "Generation_MW": 718.983,
+   "Loss_MW": 17.938,
+   "Loss_pct_of_load": 2.559,
+   "Grid_import_MW": 175.463,
+   "Wind_MW_dispatched": 143.92,
+   "Vmin_pct_33kV_and_above": 96.32,
+   "Vmax_pct_33kV_and_above": 101.86,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 102.9,
+   "Transformers_above_100pct": 2,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 4,
+   "Grid_xfmr_above_100": 2,
+   "Grid_xfmr_max_pct": 102.9,
+   "Grid_xfmr_max_id": "SHN TR01-T",
+   "Plant_xfmr_elements": 148,
+   "Plant_xfmr_max_pct": 84.1
+  },
+  {
+   "Year": 2045,
+   "Buses": 415,
+   "Load_MW": 839.901,
+   "Generation_MW": 864.503,
+   "Loss_MW": 24.602,
+   "Loss_pct_of_load": 2.929,
+   "Grid_import_MW": 124.183,
+   "Wind_MW_dispatched": 199.92,
+   "Vmin_pct_33kV_and_above": 95.39,
+   "Vmax_pct_33kV_and_above": 101.93,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 84.1,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 0,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 70.3,
+   "Grid_xfmr_max_id": "ABH TR01-T",
+   "Plant_xfmr_elements": 201,
+   "Plant_xfmr_max_pct": 84.1
+  },
+  {
+   "Year": 2050,
+   "Buses": 511,
+   "Load_MW": 962.232,
+   "Generation_MW": 998.864,
+   "Loss_MW": 36.632,
+   "Loss_pct_of_load": 3.807,
+   "Grid_import_MW": 74.024,
+   "Wind_MW_dispatched": 255.84,
+   "Vmin_pct_33kV_and_above": 95.45,
+   "Vmax_pct_33kV_and_above": 102.29,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 84.1,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 0,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 77.0,
+   "Grid_xfmr_max_id": "SHN TR02-P",
+   "Plant_xfmr_elements": 251,
+   "Plant_xfmr_max_pct": 84.1
+  },
+  {
+   "Year": 2055,
+   "Buses": 579,
+   "Load_MW": 1070.263,
+   "Generation_MW": 1116.82,
+   "Loss_MW": 46.557,
+   "Loss_pct_of_load": 4.35,
+   "Grid_import_MW": 59.58,
+   "Wind_MW_dispatched": 271.84,
+   "Vmin_pct_33kV_and_above": 98.69,
+   "Vmax_pct_33kV_and_above": 102.58,
+   "Buses_outside_95_105": 0,
+   "Max_transformer_loading_pct": 91.8,
+   "Transformers_above_100pct": 0,
+   "Grid_xfmr_elements": 36,
+   "Grid_xfmr_above_80": 4,
+   "Grid_xfmr_above_100": 0,
+   "Grid_xfmr_max_pct": 91.8,
+   "Grid_xfmr_max_id": "SHN TR02-P",
+   "Plant_xfmr_elements": 285,
+   "Plant_xfmr_max_pct": 84.1
+  }
+ ],
+ "plan": [
+  {
+   "Year": 2030,
+   "Target": 0.35,
+   "Total_GWh": 1436.205,
+   "Req_Ren_GWh": 502.672,
+   "Cum_PV_MW": 165.857,
+   "Cum_Wind_MW": 50.22
+  },
+  {
+   "Year": 2035,
+   "Target": 0.45,
+   "Total_GWh": 1655.175,
+   "Req_Ren_GWh": 744.829,
+   "Cum_PV_MW": 234.965,
+   "Cum_Wind_MW": 81.813
+  },
+  {
+   "Year": 2040,
+   "Target": 0.55,
+   "Total_GWh": 1992.466,
+   "Req_Ren_GWh": 1095.856,
+   "Cum_PV_MW": 335.144,
+   "Cum_Wind_MW": 127.609
+  },
+  {
+   "Year": 2045,
+   "Target": 0.62,
+   "Total_GWh": 2394.232,
+   "Req_Ren_GWh": 1484.424,
+   "Cum_PV_MW": 446.037,
+   "Cum_Wind_MW": 178.303
+  },
+  {
+   "Year": 2050,
+   "Target": 0.68,
+   "Total_GWh": 2690.239,
+   "Req_Ren_GWh": 1829.362,
+   "Cum_PV_MW": 544.478,
+   "Cum_Wind_MW": 223.304
+  },
+  {
+   "Year": 2055,
+   "Target": 0.72,
+   "Total_GWh": 2991.609,
+   "Req_Ren_GWh": 2153.958,
+   "Cum_PV_MW": 637.114,
+   "Cum_Wind_MW": 265.652
+  }
+ ],
+ "xfmr": [
+  {
+   "id": "ATB33",
+   "cap": 200,
+   "thr": 160,
+   "year": 2040
+  },
+  {
+   "id": "ATB11.5",
+   "cap": 80,
+   "thr": 64,
+   "year": 2027
+  },
+  {
+   "id": "SHN33",
+   "cap": 200,
+   "thr": 160,
+   "year": 2043
+  },
+  {
+   "id": "SHN11.5",
+   "cap": 80,
+   "thr": 64,
+   "year": 2025
+  },
+  {
+   "id": "BRB33",
+   "cap": 200,
+   "thr": 160,
+   "year": null
+  },
+  {
+   "id": "BRB11.5",
+   "cap": 80,
+   "thr": 64,
+   "year": null
+  },
+  {
+   "id": "GBS33",
+   "cap": 100,
+   "thr": 80,
+   "year": null
+  },
+  {
+   "id": "GBS11.5",
+   "cap": 26,
+   "thr": 20.8,
+   "year": null
+  },
+  {
+   "id": "ABH33",
+   "cap": 100,
+   "thr": 80,
+   "year": null
+  },
+  {
+   "id": "ABH11.5",
+   "cap": 26,
+   "thr": 20.8,
+   "year": 2051
+  }
+ ],
+ "cum_inst": {
+  "2030": {
+   "BESS": 33.17,
+   "PV": 109.86000000000001,
+   "Wind": 50.209999999999994
+  },
+  "2035": {
+   "BESS": 80.17,
+   "PV": 178.97000000000003,
+   "Wind": 81.81
+  },
+  "2040": {
+   "BESS": 147.2,
+   "PV": 279.15000000000003,
+   "Wind": 127.61
+  },
+  "2045": {
+   "BESS": 236.39999999999998,
+   "PV": 390.0400000000001,
+   "Wind": 178.31
+  },
+  "2050": {
+   "BESS": 345.28999999999996,
+   "PV": 488.4700000000001,
+   "Wind": 223.31
+  },
+  "2055": {
+   "BESS": 472.71,
+   "PV": 581.1000000000001,
+   "Wind": 265.66
+  }
+ },
+ "bess_steps": {
+  "2030": {
+   "mw": 33.17,
+   "mwh": 66.34,
+   "dur": 2.0
+  },
+  "2035": {
+   "mw": 47.0,
+   "mwh": 94.0,
+   "dur": 2.0
+  },
+  "2040": {
+   "mw": 67.03,
+   "mwh": 201.08999999999997,
+   "dur": 2.9999999999999996
+  },
+  "2045": {
+   "mw": 89.2,
+   "mwh": 267.62,
+   "dur": 3.0002242152466367
+  },
+  "2050": {
+   "mw": 108.89,
+   "mwh": 435.58,
+   "dur": 4.000183671595187
+  },
+  "2055": {
+   "mw": 127.42,
+   "mwh": 509.68999999999994,
+   "dur": 4.000078480615287
+  }
+ },
+ "bess_cum_mwh": {
+  "2030": 66.34,
+  "2035": 160.34,
+  "2040": 361.42999999999995,
+  "2045": 629.05,
+  "2050": 1064.6299999999999,
+  "2055": 1574.3199999999997
+ },
+ "by_sub": {
+  "ABH": {
+   "BESS": 47.27,
+   "PV": 58.11,
+   "Wind": 159.4,
+   "BESS_MWh": 157.43
+  },
+  "ATB": {
+   "BESS": 165.45,
+   "PV": 203.38,
+   "Wind": 0.0,
+   "BESS_MWh": 551.01
+  },
+  "BRB": {
+   "BESS": 94.54,
+   "PV": 116.23,
+   "Wind": 53.13,
+   "BESS_MWh": 314.87
+  },
+  "SHN": {
+   "BESS": 165.45,
+   "PV": 203.38,
+   "Wind": 53.13,
+   "BESS_MWh": 551.01
+  }
+ },
+ "units": {
+  "pv_blocks": 157.0,
+  "wtg": 76.0,
+  "pcs": 106.0
+ },
+ "monthly": [
+  {
+   "Month": 1,
+   "Demand_GWh": 242.073,
+   "PV_GWh": 92.882,
+   "Wind_GWh": 25.126,
+   "Renewable_GWh": 118.008,
+   "Share_pct": 48.749,
+   "CF_pv": 0.196,
+   "CF_wind": 0.127
+  },
+  {
+   "Month": 2,
+   "Demand_GWh": 257.124,
+   "PV_GWh": 91.52,
+   "Wind_GWh": 30.207,
+   "Renewable_GWh": 121.727,
+   "Share_pct": 47.342,
+   "CF_pv": 0.214,
+   "CF_wind": 0.169
+  },
+  {
+   "Month": 3,
+   "Demand_GWh": 255.786,
+   "PV_GWh": 109.77,
+   "Wind_GWh": 43.418,
+   "Renewable_GWh": 153.188,
+   "Share_pct": 59.889,
+   "CF_pv": 0.232,
+   "CF_wind": 0.22
+  },
+  {
+   "Month": 4,
+   "Demand_GWh": 204.594,
+   "PV_GWh": 114.4,
+   "Wind_GWh": 57.638,
+   "Renewable_GWh": 172.038,
+   "Share_pct": 84.088,
+   "CF_pv": 0.249,
+   "CF_wind": 0.301
+  },
+  {
+   "Month": 5,
+   "Demand_GWh": 184.25,
+   "PV_GWh": 126.657,
+   "Wind_GWh": 84.802,
+   "Renewable_GWh": 211.459,
+   "Share_pct": 100.0,
+   "CF_pv": 0.267,
+   "CF_wind": 0.429
+  },
+  {
+   "Month": 6,
+   "Demand_GWh": 295.725,
+   "PV_GWh": 127.474,
+   "Wind_GWh": 112.574,
+   "Renewable_GWh": 240.048,
+   "Share_pct": 81.173,
+   "CF_pv": 0.278,
+   "CF_wind": 0.589
+  },
+  {
+   "Month": 7,
+   "Demand_GWh": 255.161,
+   "PV_GWh": 130.035,
+   "Wind_GWh": 130.851,
+   "Renewable_GWh": 260.886,
+   "Share_pct": 100.0,
+   "CF_pv": 0.274,
+   "CF_wind": 0.662
+  },
+  {
+   "Month": 8,
+   "Demand_GWh": 247.08,
+   "PV_GWh": 124.968,
+   "Wind_GWh": 116.326,
+   "Renewable_GWh": 241.294,
+   "Share_pct": 97.658,
+   "CF_pv": 0.264,
+   "CF_wind": 0.589
+  },
+  {
+   "Month": 9,
+   "Demand_GWh": 243.683,
+   "PV_GWh": 117.669,
+   "Wind_GWh": 87.66,
+   "Renewable_GWh": 205.328,
+   "Share_pct": 84.261,
+   "CF_pv": 0.257,
+   "CF_wind": 0.458
+  },
+  {
+   "Month": 10,
+   "Demand_GWh": 295.895,
+   "PV_GWh": 113.147,
+   "Wind_GWh": 59.559,
+   "Renewable_GWh": 172.706,
+   "Share_pct": 58.367,
+   "CF_pv": 0.239,
+   "CF_wind": 0.301
+  },
+  {
+   "Month": 11,
+   "Demand_GWh": 298.871,
+   "PV_GWh": 98.057,
+   "Wind_GWh": 38.613,
+   "Renewable_GWh": 136.67,
+   "Share_pct": 45.729,
+   "CF_pv": 0.214,
+   "CF_wind": 0.202
+  },
+  {
+   "Month": 12,
+   "Demand_GWh": 211.368,
+   "PV_GWh": 92.882,
+   "Wind_GWh": 27.724,
+   "Renewable_GWh": 120.606,
+   "Share_pct": 57.06,
+   "CF_pv": 0.196,
+   "CF_wind": 0.14
+  }
+ ],
+ "peakday": [
+  {
+   "Shape": "Workbook profile",
+   "Day_LF": 0.84,
+   "Case": "Low-resource day",
+   "PV_mult": 0.85,
+   "Wind_mult": 0.5,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 847.28,
+   "Import_peak_with_BESS_MW": 691.76,
+   "Reduction_MW": 155.52,
+   "Reduction_pct": 18.35,
+   "Renewable_share_day_pct": 19.77,
+   "BESS_throughput_MWh": 1019.71,
+   "Curtailed_MWh": 0.0
+  },
+  {
+   "Shape": "Workbook profile",
+   "Day_LF": 0.84,
+   "Case": "Typical day",
+   "PV_mult": 1.0,
+   "Wind_mult": 1.0,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 807.25,
+   "Import_peak_with_BESS_MW": 629.61,
+   "Reduction_MW": 177.64,
+   "Reduction_pct": 22.01,
+   "Renewable_share_day_pct": 27.11,
+   "BESS_throughput_MWh": 1168.11,
+   "Curtailed_MWh": 0.0
+  },
+  {
+   "Shape": "Workbook profile",
+   "Day_LF": 0.84,
+   "Case": "Windy day",
+   "PV_mult": 1.0,
+   "Wind_mult": 1.5,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 767.23,
+   "Import_peak_with_BESS_MW": 589.58,
+   "Reduction_MW": 177.64,
+   "Reduction_pct": 23.15,
+   "Renewable_share_day_pct": 31.78,
+   "BESS_throughput_MWh": 1168.11,
+   "Curtailed_MWh": 0.0
+  },
+  {
+   "Shape": "Baseline-consistent profile",
+   "Day_LF": 0.46,
+   "Case": "Low-resource day",
+   "PV_mult": 0.85,
+   "Wind_mult": 0.5,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 654.44,
+   "Import_peak_with_BESS_MW": 401.8,
+   "Reduction_MW": 252.63,
+   "Reduction_pct": 38.6,
+   "Renewable_share_day_pct": 36.05,
+   "BESS_throughput_MWh": 1344.18,
+   "Curtailed_MWh": 0.51
+  },
+  {
+   "Shape": "Baseline-consistent profile",
+   "Day_LF": 0.46,
+   "Case": "Typical day",
+   "PV_mult": 1.0,
+   "Wind_mult": 1.0,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 572.62,
+   "Import_peak_with_BESS_MW": 305.07,
+   "Reduction_MW": 267.55,
+   "Reduction_pct": 46.72,
+   "Renewable_share_day_pct": 49.44,
+   "BESS_throughput_MWh": 1344.18,
+   "Curtailed_MWh": 0.0
+  },
+  {
+   "Shape": "Baseline-consistent profile",
+   "Day_LF": 0.46,
+   "Case": "Windy day",
+   "PV_mult": 1.0,
+   "Wind_mult": 1.5,
+   "Demand_peak_MW": 1020.76,
+   "Import_peak_no_BESS_MW": 532.59,
+   "Import_peak_with_BESS_MW": 265.04,
+   "Reduction_MW": 267.55,
+   "Reduction_pct": 50.24,
+   "Renewable_share_day_pct": 57.68,
+   "BESS_throughput_MWh": 1344.18,
+   "Curtailed_MWh": 32.03
+  }
+ ],
+ "capex": [
+  {
+   "Case": "Low",
+   "PV_MUSD": 406.77,
+   "Wind_MUSD": 265.66,
+   "BESS_MUSD": 314.86,
+   "Network_MUSD": 148.09,
+   "Total_MUSD": 1135.39,
+   "Annualised_MUSD": 125.08,
+   "CRF": 0.11
+  },
+  {
+   "Case": "Central",
+   "PV_MUSD": 509.04,
+   "Wind_MUSD": 338.45,
+   "BESS_MUSD": 472.3,
+   "Network_MUSD": 197.97,
+   "Total_MUSD": 1517.76,
+   "Annualised_MUSD": 167.21,
+   "CRF": 0.11
+  },
+  {
+   "Case": "High",
+   "PV_MUSD": 755.43,
+   "Wind_MUSD": 504.75,
+   "BESS_MUSD": 708.44,
+   "Network_MUSD": 295.29,
+   "Total_MUSD": 2263.92,
+   "Annualised_MUSD": 249.41,
+   "CRF": 0.11
+  }
+ ],
+ "sc": [
+  {
+   "Bus": "ATB500",
+   "kV": 500.0,
+   "Ik_2025_kA": 2.551,
+   "Ik_2030_kA": 2.898,
+   "Ik_2035_kA": 3.064,
+   "Ik_2040_kA": 3.289,
+   "Ik_2045_kA": 3.492,
+   "Ik_2050_kA": 3.741,
+   "Lo_2050_kA": 3.696,
+   "Hi_2050_kA": 3.741,
+   "Ik_2055_kA": 3.968,
+   "Lo_2055_kA": 3.899,
+   "Hi_2055_kA": 3.968,
+   "Rating_last_kA": 63.0,
+   "Duty_over_rating_2045_pct": 5.543,
+   "Change_pct": 36.916
+  },
+  {
+   "Bus": "ATB220",
+   "kV": 220.0,
+   "Ik_2025_kA": 3.906,
+   "Ik_2030_kA": 4.725,
+   "Ik_2035_kA": 5.135,
+   "Ik_2040_kA": 5.732,
+   "Ik_2045_kA": 6.387,
+   "Ik_2050_kA": 6.968,
+   "Lo_2050_kA": 6.968,
+   "Hi_2050_kA": 7.042,
+   "Ik_2055_kA": 7.565,
+   "Lo_2055_kA": 7.565,
+   "Hi_2055_kA": 7.697,
+   "Rating_last_kA": null,
+   "Duty_over_rating_2045_pct": null,
+   "Change_pct": 63.504
+  },
+  {
+   "Bus": "SHN220",
+   "kV": 220.0,
+   "Ik_2025_kA": 2.195,
+   "Ik_2030_kA": 2.638,
+   "Ik_2035_kA": 2.839,
+   "Ik_2040_kA": 3.204,
+   "Ik_2045_kA": 3.549,
+   "Ik_2050_kA": 3.867,
+   "Lo_2050_kA": 3.867,
+   "Hi_2050_kA": 3.907,
+   "Ik_2055_kA": 4.195,
+   "Lo_2055_kA": 4.195,
+   "Hi_2055_kA": 4.262,
+   "Rating_last_kA": 80.0,
+   "Duty_over_rating_2045_pct": 4.436,
+   "Change_pct": 61.68
+  },
+  {
+   "Bus": "BRB220",
+   "kV": 220.0,
+   "Ik_2025_kA": 2.98,
+   "Ik_2030_kA": 3.678,
+   "Ik_2035_kA": 4.008,
+   "Ik_2040_kA": 4.486,
+   "Ik_2045_kA": 4.974,
+   "Ik_2050_kA": 5.464,
+   "Lo_2050_kA": 5.456,
+   "Hi_2050_kA": 5.464,
+   "Ik_2055_kA": 5.944,
+   "Lo_2055_kA": 5.939,
+   "Hi_2055_kA": 5.951,
+   "Rating_last_kA": 80.0,
+   "Duty_over_rating_2045_pct": 6.218,
+   "Change_pct": 66.908
+  },
+  {
+   "Bus": "GBS220",
+   "kV": 220.0,
+   "Ik_2025_kA": 2.562,
+   "Ik_2030_kA": 3.049,
+   "Ik_2035_kA": 3.245,
+   "Ik_2040_kA": 3.65,
+   "Ik_2045_kA": 3.968,
+   "Ik_2050_kA": 4.319,
+   "Lo_2050_kA": 4.286,
+   "Hi_2050_kA": 4.344,
+   "Ik_2055_kA": 4.66,
+   "Lo_2055_kA": 4.604,
+   "Hi_2055_kA": 4.706,
+   "Rating_last_kA": 80.0,
+   "Duty_over_rating_2045_pct": 4.96,
+   "Change_pct": 54.882
+  },
+  {
+   "Bus": "ABH220",
+   "kV": 220.0,
+   "Ik_2025_kA": 1.147,
+   "Ik_2030_kA": 1.402,
+   "Ik_2035_kA": 1.51,
+   "Ik_2040_kA": 1.724,
+   "Ik_2045_kA": 1.937,
+   "Ik_2050_kA": 2.115,
+   "Lo_2050_kA": 2.115,
+   "Hi_2050_kA": 2.151,
+   "Ik_2055_kA": 2.305,
+   "Lo_2055_kA": 2.305,
+   "Hi_2055_kA": 2.365,
+   "Rating_last_kA": 80.0,
+   "Duty_over_rating_2045_pct": 2.422,
+   "Change_pct": 68.96
+  },
+  {
+   "Bus": "ATB33",
+   "kV": 33.0,
+   "Ik_2025_kA": 14.522,
+   "Ik_2030_kA": 17.0,
+   "Ik_2035_kA": 17.425,
+   "Ik_2040_kA": 29.18,
+   "Ik_2045_kA": 31.563,
+   "Ik_2050_kA": 35.817,
+   "Lo_2050_kA": 33.947,
+   "Hi_2050_kA": 40.195,
+   "Ik_2055_kA": 40.443,
+   "Lo_2055_kA": 36.33,
+   "Hi_2055_kA": 47.264,
+   "Rating_last_kA": 40.0,
+   "Duty_over_rating_2045_pct": 78.908,
+   "Change_pct": 117.355
+  },
+  {
+   "Bus": "SHN33",
+   "kV": 33.0,
+   "Ik_2025_kA": 9.615,
+   "Ik_2030_kA": 12.149,
+   "Ik_2035_kA": 13.834,
+   "Ik_2040_kA": 15.188,
+   "Ik_2045_kA": 19.477,
+   "Ik_2050_kA": 20.881,
+   "Lo_2050_kA": 20.881,
+   "Hi_2050_kA": 23.766,
+   "Ik_2055_kA": 23.158,
+   "Lo_2055_kA": 23.158,
+   "Hi_2055_kA": 28.055,
+   "Rating_last_kA": 40.0,
+   "Duty_over_rating_2045_pct": 48.692,
+   "Change_pct": 102.575
+  },
+  {
+   "Bus": "BRB33",
+   "kV": 33.0,
+   "Ik_2025_kA": 11.626,
+   "Ik_2030_kA": 12.865,
+   "Ik_2035_kA": 13.202,
+   "Ik_2040_kA": 14.385,
+   "Ik_2045_kA": 14.527,
+   "Ik_2050_kA": 15.517,
+   "Lo_2050_kA": 14.668,
+   "Hi_2050_kA": 15.517,
+   "Ik_2055_kA": 16.249,
+   "Lo_2055_kA": 14.81,
+   "Hi_2055_kA": 16.249,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 46.116,
+   "Change_pct": 24.946
+  },
+  {
+   "Bus": "GBS33",
+   "kV": 33.0,
+   "Ik_2025_kA": 7.699,
+   "Ik_2030_kA": 8.142,
+   "Ik_2035_kA": 8.172,
+   "Ik_2040_kA": 8.533,
+   "Ik_2045_kA": 8.937,
+   "Ik_2050_kA": 9.157,
+   "Lo_2050_kA": 9.157,
+   "Hi_2050_kA": 9.342,
+   "Ik_2055_kA": 9.443,
+   "Lo_2055_kA": 9.443,
+   "Hi_2055_kA": 9.746,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 28.372,
+   "Change_pct": 16.076
+  },
+  {
+   "Bus": "ABH33",
+   "kV": 33.0,
+   "Ik_2025_kA": 4.931,
+   "Ik_2030_kA": 5.572,
+   "Ik_2035_kA": 5.752,
+   "Ik_2040_kA": 6.613,
+   "Ik_2045_kA": 6.955,
+   "Ik_2050_kA": 7.491,
+   "Lo_2050_kA": 7.296,
+   "Hi_2050_kA": 7.643,
+   "Ik_2055_kA": 8.0,
+   "Lo_2055_kA": 7.638,
+   "Hi_2055_kA": 8.244,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 22.079,
+   "Change_pct": 41.033
+  },
+  {
+   "Bus": "ATB11",
+   "kV": 11.5,
+   "Ik_2025_kA": 25.909,
+   "Ik_2030_kA": 39.965,
+   "Ik_2035_kA": 40.594,
+   "Ik_2040_kA": 75.044,
+   "Ik_2045_kA": 80.505,
+   "Ik_2050_kA": 95.685,
+   "Lo_2050_kA": 85.966,
+   "Hi_2050_kA": 105.292,
+   "Ik_2055_kA": 110.112,
+   "Lo_2055_kA": 91.427,
+   "Hi_2055_kA": 125.247,
+   "Rating_last_kA": 100.0,
+   "Duty_over_rating_2045_pct": 80.505,
+   "Change_pct": 210.726
+  },
+  {
+   "Bus": "SHN11",
+   "kV": 11.5,
+   "Ik_2025_kA": 19.745,
+   "Ik_2030_kA": 31.13,
+   "Ik_2035_kA": 35.125,
+   "Ik_2040_kA": 38.57,
+   "Ik_2045_kA": 52.196,
+   "Ik_2050_kA": 57.056,
+   "Lo_2050_kA": 57.056,
+   "Hi_2050_kA": 65.821,
+   "Ik_2055_kA": 64.29,
+   "Lo_2055_kA": 64.29,
+   "Hi_2055_kA": 79.447,
+   "Rating_last_kA": 63.0,
+   "Duty_over_rating_2045_pct": 82.85,
+   "Change_pct": 164.349
+  },
+  {
+   "Bus": "BRB11",
+   "kV": 11.5,
+   "Ik_2025_kA": 22.505,
+   "Ik_2030_kA": 23.824,
+   "Ik_2035_kA": 23.916,
+   "Ik_2040_kA": 24.968,
+   "Ik_2045_kA": 26.167,
+   "Ik_2050_kA": 26.817,
+   "Lo_2050_kA": 26.817,
+   "Hi_2050_kA": 27.366,
+   "Ik_2055_kA": 27.663,
+   "Lo_2055_kA": 27.663,
+   "Hi_2055_kA": 28.565,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 83.071,
+   "Change_pct": 16.271
+  },
+  {
+   "Bus": "GBS11",
+   "kV": 11.5,
+   "Ik_2025_kA": 9.696,
+   "Ik_2030_kA": 9.697,
+   "Ik_2035_kA": 9.638,
+   "Ik_2040_kA": 10.387,
+   "Ik_2045_kA": 10.345,
+   "Ik_2050_kA": 10.549,
+   "Lo_2050_kA": 10.302,
+   "Hi_2050_kA": 10.83,
+   "Ik_2055_kA": 10.748,
+   "Lo_2055_kA": 10.26,
+   "Hi_2055_kA": 11.183,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 32.841,
+   "Change_pct": 6.693
+  },
+  {
+   "Bus": "ABH11",
+   "kV": 11.5,
+   "Ik_2025_kA": 7.821,
+   "Ik_2030_kA": 8.239,
+   "Ik_2035_kA": 8.351,
+   "Ik_2040_kA": 8.796,
+   "Ik_2045_kA": 8.988,
+   "Ik_2050_kA": 9.306,
+   "Lo_2050_kA": 9.18,
+   "Hi_2050_kA": 9.348,
+   "Ik_2055_kA": 9.595,
+   "Lo_2055_kA": 9.372,
+   "Hi_2055_kA": 9.667,
+   "Rating_last_kA": 31.5,
+   "Duty_over_rating_2045_pct": 28.533,
+   "Change_pct": 14.921
+  }
+ ],
+ "brk": [
+  {
+   "Bus": "ATB500",
+   "Year": 2025,
+   "Duty_kA": 2.551,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 4.049,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2030,
+   "Duty_kA": 2.898,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 4.599,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2035,
+   "Duty_kA": 3.064,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 4.864,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2040,
+   "Duty_kA": 3.289,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 5.22,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2045,
+   "Duty_kA": 3.492,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 5.543,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2050,
+   "Duty_kA": 3.741,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 5.938,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ATB500",
+   "Year": 2055,
+   "Duty_kA": 3.968,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 6.299,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2025,
+   "Duty_kA": 2.195,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 2.744,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2030,
+   "Duty_kA": 2.638,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 3.297,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2035,
+   "Duty_kA": 2.839,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 3.549,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2040,
+   "Duty_kA": 3.204,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.005,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2045,
+   "Duty_kA": 3.549,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.436,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2050,
+   "Duty_kA": 3.867,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.834,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN220",
+   "Year": 2055,
+   "Duty_kA": 4.195,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 5.243,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2025,
+   "Duty_kA": 2.98,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 3.725,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2030,
+   "Duty_kA": 3.678,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.597,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2035,
+   "Duty_kA": 4.008,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 5.01,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2040,
+   "Duty_kA": 4.486,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 5.607,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2045,
+   "Duty_kA": 4.974,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 6.218,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2050,
+   "Duty_kA": 5.464,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 6.83,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB220",
+   "Year": 2055,
+   "Duty_kA": 5.944,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 7.43,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2025,
+   "Duty_kA": 2.562,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 3.203,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2030,
+   "Duty_kA": 3.049,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 3.811,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2035,
+   "Duty_kA": 3.245,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.057,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2040,
+   "Duty_kA": 3.65,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.563,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2045,
+   "Duty_kA": 3.968,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 4.96,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2050,
+   "Duty_kA": 4.319,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 5.399,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS220",
+   "Year": 2055,
+   "Duty_kA": 4.66,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 5.825,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2025,
+   "Duty_kA": 1.147,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 1.433,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2030,
+   "Duty_kA": 1.402,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 1.753,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2035,
+   "Duty_kA": 1.51,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 1.887,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2040,
+   "Duty_kA": 1.724,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 2.154,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2045,
+   "Duty_kA": 1.937,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 2.422,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2050,
+   "Duty_kA": 2.115,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 2.643,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH220",
+   "Year": 2055,
+   "Duty_kA": 2.305,
+   "Rating_kA": 80.0,
+   "Duty_over_rating_pct": 2.881,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2025,
+   "Duty_kA": 14.522,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 36.304,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2030,
+   "Duty_kA": 17.0,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 42.5,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2035,
+   "Duty_kA": 17.425,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 43.562,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2040,
+   "Duty_kA": 29.18,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 72.95,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2045,
+   "Duty_kA": 31.563,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 78.908,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2050,
+   "Duty_kA": 35.817,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 89.542,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ATB33",
+   "Year": 2055,
+   "Duty_kA": 40.443,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 101.108,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2025,
+   "Duty_kA": 9.615,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 24.036,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2030,
+   "Duty_kA": 12.149,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 30.372,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2035,
+   "Duty_kA": 13.834,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 34.585,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2040,
+   "Duty_kA": 15.188,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 37.969,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2045,
+   "Duty_kA": 19.477,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 48.692,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2050,
+   "Duty_kA": 20.881,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 52.203,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN33",
+   "Year": 2055,
+   "Duty_kA": 23.158,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 57.894,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2025,
+   "Duty_kA": 11.626,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 36.909,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2030,
+   "Duty_kA": 12.865,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 40.84,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2035,
+   "Duty_kA": 13.202,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 41.911,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2040,
+   "Duty_kA": 14.385,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 45.666,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2045,
+   "Duty_kA": 14.527,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 46.116,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2050,
+   "Duty_kA": 15.517,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 49.261,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB33",
+   "Year": 2055,
+   "Duty_kA": 16.249,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 51.585,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2025,
+   "Duty_kA": 7.699,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 24.442,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2030,
+   "Duty_kA": 8.142,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 25.848,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2035,
+   "Duty_kA": 8.172,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 25.944,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2040,
+   "Duty_kA": 8.533,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 27.087,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2045,
+   "Duty_kA": 8.937,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 28.372,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2050,
+   "Duty_kA": 9.157,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 29.068,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS33",
+   "Year": 2055,
+   "Duty_kA": 9.443,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 29.978,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2025,
+   "Duty_kA": 4.931,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 15.655,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2030,
+   "Duty_kA": 5.572,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 17.69,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2035,
+   "Duty_kA": 5.752,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 18.26,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2040,
+   "Duty_kA": 6.613,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 20.994,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2045,
+   "Duty_kA": 6.955,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 22.079,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2050,
+   "Duty_kA": 7.491,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 23.781,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH33",
+   "Year": 2055,
+   "Duty_kA": 8.0,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 25.396,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2025,
+   "Duty_kA": 25.909,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 64.772,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2030,
+   "Duty_kA": 39.965,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 99.914,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2035,
+   "Duty_kA": 40.594,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 101.486,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2040,
+   "Duty_kA": 75.044,
+   "Rating_kA": 100.0,
+   "Duty_over_rating_pct": 75.044,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2045,
+   "Duty_kA": 80.505,
+   "Rating_kA": 100.0,
+   "Duty_over_rating_pct": 80.505,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2050,
+   "Duty_kA": 95.685,
+   "Rating_kA": 100.0,
+   "Duty_over_rating_pct": 95.685,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ATB11",
+   "Year": 2055,
+   "Duty_kA": 110.112,
+   "Rating_kA": 100.0,
+   "Duty_over_rating_pct": 110.112,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2025,
+   "Duty_kA": 19.745,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 49.363,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2030,
+   "Duty_kA": 31.13,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 77.825,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2035,
+   "Duty_kA": 35.125,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 87.811,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2040,
+   "Duty_kA": 38.57,
+   "Rating_kA": 40.0,
+   "Duty_over_rating_pct": 96.426,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2045,
+   "Duty_kA": 52.196,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 82.85,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2050,
+   "Duty_kA": 57.056,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 90.565,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "SHN11",
+   "Year": 2055,
+   "Duty_kA": 64.29,
+   "Rating_kA": 63.0,
+   "Duty_over_rating_pct": 102.047,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2025,
+   "Duty_kA": 22.505,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 71.446,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2030,
+   "Duty_kA": 23.824,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 75.633,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2035,
+   "Duty_kA": 23.916,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 75.923,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2040,
+   "Duty_kA": 24.968,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 79.264,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2045,
+   "Duty_kA": 26.167,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 83.071,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2050,
+   "Duty_kA": 26.817,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 85.132,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "BRB11",
+   "Year": 2055,
+   "Duty_kA": 27.663,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 87.82,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2025,
+   "Duty_kA": 9.696,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 30.78,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2030,
+   "Duty_kA": 9.697,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 30.786,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2035,
+   "Duty_kA": 9.638,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 30.597,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2040,
+   "Duty_kA": 10.387,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 32.976,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2045,
+   "Duty_kA": 10.345,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 32.841,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2050,
+   "Duty_kA": 10.549,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 33.489,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "GBS11",
+   "Year": 2055,
+   "Duty_kA": 10.748,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 34.12,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2025,
+   "Duty_kA": 7.821,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 24.828,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2030,
+   "Duty_kA": 8.239,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 26.157,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2035,
+   "Duty_kA": 8.351,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 26.511,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2040,
+   "Duty_kA": 8.796,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 27.924,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2045,
+   "Duty_kA": 8.988,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 28.533,
+   "Extrapolated": false
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2050,
+   "Duty_kA": 9.306,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 29.543,
+   "Extrapolated": true
+  },
+  {
+   "Bus": "ABH11",
+   "Year": 2055,
+   "Duty_kA": 9.595,
+   "Rating_kA": 31.5,
+   "Duty_over_rating_pct": 30.461,
+   "Extrapolated": true
+  }
+ ],
+ "scmeta": {
+  "grid_row": "MWP MWP500 4360 500 0.05732154 2.292861 0.025",
+  "years_computed": "2025,2030,2035,2040,2045",
+  "years_extrap": "2050,2055",
+  "last_year": "2045"
+ },
+ "supply": [
+  {
+   "Case": "No PV (night-type)",
+   "Load_MW": 1070.353,
+   "Grid_swing_MW": 627.214,
+   "Nonswing_sources_MW": 517.64,
+   "Losses_MW": 72.576,
+   "Losses_pct_of_load": 6.781,
+   "Shunt_Mvar": -371.588,
+   "Critical_alerts": 92,
+   "Marginal_alerts": 49,
+   "Vmin_alert_pct": 94.057,
+   "Vmax_alert_pct": 115.933,
+   "Buses": 297
+  },
+  {
+   "Case": "No wind (noon)",
+   "Load_MW": 1068.569,
+   "Grid_swing_MW": 324.512,
+   "Nonswing_sources_MW": 785.4,
+   "Losses_MW": 39.455,
+   "Losses_pct_of_load": 3.692,
+   "Shunt_Mvar": -430.98,
+   "Critical_alerts": 0,
+   "Marginal_alerts": 5,
+   "Vmin_alert_pct": 97.114,
+   "Vmax_alert_pct": 102.424,
+   "Buses": 437
+  }
+ ],
+ "classes": {
+  "placeholder": 14,
+  "climate": 11,
+  "identifier": 9,
+  "core": 6,
+  "climate_approx": 6,
+  "driver": 5
+ }
+}
