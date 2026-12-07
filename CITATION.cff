@@ -1,8 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it using these metadata and the associated paper."
 title: "River Nile State PV-wind-BESS planning: reconstructed baseline, demand projection, adequacy and load-flow summaries (code and data)"
-version: "1.0.0"
-date-released: "2026-12-05"
+version: "v1.0.0"
+date-released: "2026-12-07"
+doi: 10.5281/zenodo.24910771
+repository-code: "https://github.com/awab-99/rns-hybrid-planning"
 license: MIT
 authors:
   - family-names: Abbas
@@ -18,8 +20,8 @@ authors:
   - family-names: Aldabi
     given-names: Alzubair Hassan Karamallah
     affiliation: "Nile Valley University, Sudan"
-  - family-names: Ribah
-    given-names: Mashaer Alsir
+  - family-names: Rabbah
+    given-names: Mashaair Elsir
     affiliation: "Nile Valley University, Sudan"
 abstract: "Code and data supporting a planning study of a decentralised PV-wind-BESS hybrid system for River Nile State, Sudan, 2025-2055: a reconstructed monthly baseline (calibrated, not measured), a NARX-type demand projection, scenario and adequacy analyses, and summaries of ETAP load-flow and short-circuit studies."
 keywords:
